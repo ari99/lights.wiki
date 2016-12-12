@@ -6,12 +6,12 @@ This project demonstrates object oriented design and extensibility. It displays 
 
 -----To build the executable jar, from the root directory:
 
-mvn package;
+`mvn package;`
 
 -----To run it:
 
-cd target;
-java -jar lights-0.0.1-SNAPSHOT.jar;
+`cd target;`
+`java -jar lights-0.0.1-SNAPSHOT.jar;`
 
 
 
